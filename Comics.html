@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Outlast Trials Collections</title>
+    <link rel="icon" type="image/x-icon" href="/img/websiteImg.png">
+
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Theme-Only Stylesheet (No media queries or layout CSS) -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-black text-light">
+
+  <!-- HEADER (Responsive Bootstrap Navbar) -->
+  <header class="border-bottom border-secondary border-opacity-50">
+    <nav class="navbar navbar-expand-md navbar-dark bg-black py-3" aria-label="Main navigation">
+      <div class="container">
+
+        <!-- Left: Brand Logo -->
+        <a class="navbar-brand fw-bold text-uppercase fs-5" href="index.html">
+          TRIALS<span class="text-danger">//</span>COLLECTIONS
+        </a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button
+          class="navbar-toggler border-secondary rounded-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+          aria-controls="mainNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Right: Collapsible Navigation Links -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto gap-2 gap-md-4 mt-3 mt-md-0 font-monospace small text-uppercase">
+            <li class="nav-item">
+              <a class="nav-link px-0" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-0" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-0" href="documents_evidence.html">Documents / Evidence</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-0 active text-white border-bottom border-danger border-2 d-inline-block px-0" aria-current="page""  href="Comics.html">Comic books</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-0" href="feedback.html">Feedback</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="container py-4 py-md-5">
+
+    <!-- Breadcrumb Navigation -->
+    <div class="border-bottom border-secondary border-opacity-50 pb-3 mb-4 mb-md-5">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb mb-0 font-monospace small text-uppercase custom-breadcrumb">
+            <li class="breadcrumb-item active text-danger" aria-current="page">Comic Books</li>
+        </ol>
+      </nav>
+    </div>
+
+  
+<!-- Split Showcase Section (Left Text + Right Peeking JS Slider) -->
+<section class="py-4 py-md-5 overflow-hidden">
+  <div class="container">
+    <div class="row align-items-center g-4 g-lg-5">
+
+      <!-- Left Column: Heading, Description & Link -->
+      <div class="col-12 col-lg-4">
+        <h1 class="h2 fw-bold text-uppercase text-white mb-3">
+          The Murkoff Collections
+        </h1>
+        <p class="small text-light text-opacity-75 lh-lg mb-4">
+          he rapidly expanding Murkoff Corporation uses science and cutting-edge
+          psychotherapy to promote liberty, prosperity, and the strength of free
+          markets around the world.
+        </p>
+      </div>
+
+      <!-- Right Column: Sliding Track Extending to the Right Edge -->
+      <div class="col-12 col-lg-8">
+        <div class="peek-slider-wrapper" id="murkoffShowcase">
+          <div class="peek-track" id="peekTrack">
+
+            <!-- Slides -->
+            <div class="peek-slide">
+              <a href="img/comics/Outlast_Trials_Chapter_1.pdf" class="d-block text-decoration-none chapter-card">
+                <div class="ratio bg-transparent chapter-img-box" style="--bs-aspect-ratio: 133.33%;">
+                  <img src="img/comics/comics_img/1.webp" class="w-100 h-100 object-fit-contain" alt="Chapter 1" />
+                </div>
+                <div class="mt-2 mt-md-3 font-monospace small text-light">
+                  <span class="text-danger fw-bold">[</span> Chapter 1 <span class="text-danger fw-bold">]</span>
+                </div>
+              </a>
+            </div>
+
+            <div class="peek-slide">
+              <a href="img/comics/Outlast_Trials_Chapter_2.pdf" class="d-block text-decoration-none chapter-card">
+                <div class="ratio bg-transparent chapter-img-box" style="--bs-aspect-ratio: 133.33%;">
+                  <img src="img/comics/comics_img/2.webp" class="w-100 h-100 object-fit-contain" alt="Chapter 2" />
+                </div>
+                <div class="mt-2 mt-md-3 font-monospace small text-light">
+                  <span class="text-danger fw-bold">[</span> Chapter 2 <span class="text-danger fw-bold">]</span>
+                </div>
+              </a>
+            </div>
+
+            <div class="peek-slide">
+              <a href="img/comics/Outlast_Trials_Chapter_3.pdf" class="d-block text-decoration-none chapter-card">
+                <div class="ratio bg-transparent chapter-img-box" style="--bs-aspect-ratio: 133.33%;">
+                  <img src="img/comics/comics_img/3.webp" class="w-100 h-100 object-fit-contain" alt="Chapter 3" />
+                </div>
+                <div class="mt-2 mt-md-3 font-monospace small text-light">
+                  <span class="text-danger fw-bold">[</span> Chapter 3 <span class="text-danger fw-bold">]</span>
+                </div>
+              </a>
+            </div>
+
+             <div class="peek-slide">
+              <a href="img/comics/TheMurkoffCollections_Book04.pdf" class="d-block text-decoration-none chapter-card">
+                <div class="ratio bg-transparent chapter-img-box" style="--bs-aspect-ratio: 133.33%;">
+                  <img src="img/comics/comics_img/4.webp" class="w-100 h-100 object-fit-contain" alt="Chapter 4" />
+                </div>
+                <div class="mt-2 mt-md-3 font-monospace small text-light">
+                  <span class="text-danger fw-bold">[</span> Chapter 4 <span class="text-danger fw-bold">]</span>
+                </div>
+              </a>
+            </div>
+
+            <div class="peek-slide">
+              <a href="img/comics/ToT_MurkoffCollections_05.pdf" class="d-block text-decoration-none chapter-card">
+                <div class="ratio bg-transparent chapter-img-box" style="--bs-aspect-ratio: 133.33%;">
+                  <img src="img/comics/comics_img/5.webp" class="w-100 h-100 object-fit-contain" alt="Chapter 5" />
+                </div>
+                <div class="mt-2 mt-md-3 font-monospace small text-light">
+                  <span class="text-danger fw-bold">[</span> Chapter 5 <span class="text-danger fw-bold">]</span>
+                </div>
+              </a>
+            </div>
+
+            <div class="peek-slide">
+              <a href="img/comics/ToT_MurkoffCollections_06.pdf" class="d-block text-decoration-none chapter-card">
+                <div class="ratio bg-transparent chapter-img-box" style="--bs-aspect-ratio: 133.33%;">
+                  <img src="img/comics/comics_img/6.webp" class="w-100 h-100 object-fit-contain" alt="Chapter 6" />
+                </div>
+                <div class="mt-2 mt-md-3 font-monospace small text-light">
+                  <span class="text-danger fw-bold">[</span> Chapter 6 <span class="text-danger fw-bold">]</span>
+                </div>
+              </a>
+            </div>
+
+            <div class="peek-slide">
+              <a href="img/comics/MurkoffCollections_Chapter7.pdf" class="d-block text-decoration-none chapter-card">
+                <div class="ratio bg-transparent chapter-img-box" style="--bs-aspect-ratio: 133.33%;">
+                  <img src="img/comics/comics_img/7.png" class="w-100 h-100 object-fit-contain" alt="Chapter 7" />
+                </div>
+                <div class="mt-2 mt-md-3 font-monospace small text-light">
+                  <span class="text-danger fw-bold">[</span> Chapter 7 <span class="text-danger fw-bold">]</span>
+                </div>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Bottom-Right Navigation Arrows -->
+        <div class="d-flex justify-content-end gap-2 mt-3 pt-1">
+          <button type="button" class="btn peek-arrow-btn rounded-0 p-0" id="peekPrev" aria-label="Previous issue">
+            &larr;
+          </button>
+          <button type="button" class="btn peek-arrow-btn rounded-0 p-0" id="peekNext" aria-label="Next issue">
+            &rarr;
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+       
+
+<!-- Footer -->
+<footer class="bg-black border-top border-secondary border-opacity-50 mt-5 pt-5 pb-4">
+  <div class="container">
+
+    <!-- Top Footer Row -->
+    <div class="row g-4 pb-4">
+
+      <!-- Left: Brand & Corporate Statement -->
+      <div class="col-12 col-md-5">
+        <a class="d-inline-block text-decoration-none fw-bold text-uppercase fs-5 text-white mb-2" href="index.html">
+          TRIALS<span class="text-danger">//</span>COLLECTIONS
+        </a>
+        <p class="small text-secondary lh-lg mb-0">
+          Collection of all The Outlast Trials documents, evidence, comic books and much more.
+        </p>
+      </div>
+
+      <!-- Middle: Main Navigation -->
+      <div class="col-6 col-md-3 offset-md-1">
+        <h3 class="font-monospace small text-uppercase text-white mb-3">Navigation</h3>
+        <ul class="list-unstyled font-monospace small text-uppercase text-secondary d-flex flex-column gap-2 mb-0">
+          <li><a href="index.html" class="text-link">Home</a></li>
+          <li><a href="about.html" class="text-link">About</a></li>
+          <li><a href="comics.html" class="text-link">Comic Books</a></li>
+          <li><a href="feedback.html" class="text-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Right: Archive Quick Links -->
+      <div class="col-6 col-md-3">
+        <h3 class="font-monospace small text-uppercase text-white mb-3">Documents</h3>
+        <ul class="list-unstyled font-monospace small text-secondary d-flex flex-column gap-2 mb-0">
+          <li>
+            <a href="document_sites/RoadToSinyala.html" class="text-link">
+              <span class="text-danger fw-bold">[</span> The Road To Sinyala <span class="text-danger fw-bold">]</span>
+            </a>
+          </li>
+          <li>
+            <a href="document_sites/Variators.html" class="text-link">
+              <span class="text-danger fw-bold">[</span> Variators <span class="text-danger fw-bold">]</span>
+            </a>
+          </li>
+          <li>
+            <a href="document_sites/EscapeEvent.html" class="text-link">
+              <span class="text-danger fw-bold">[</span> Escape Event, 1960 <span class="text-danger fw-bold">]</span>
+            </a>
+          </li>
+          <li>
+            <a href="document_sites/SisterLiliya.html" class="text-link">
+              <span class="text-danger fw-bold">[</span> Sister Liliya <span class="text-danger fw-bold">]</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom Copyright -->
+    <div class="border-top border-secondary border-opacity-25 pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 font-monospace small text-secondary">
+      <span class="copyright-text">&copy; Trials Collection is an unofficial fan project and is not affiliated with, endorsed or sponsored by Red Barrels Inc. “The Outlast Trials” and “Outlast” are trademarks of Red Barrels Inc. All other trademarks and copyrights belong to their respective owners.</span>
+    </div>
+
+  </div>
+</footer>
+
+  </main>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const track = document.getElementById('peekTrack');
+    const slides = track.querySelectorAll('.peek-slide');
+    const prevBtn = document.getElementById('peekPrev');
+    const nextBtn = document.getElementById('peekNext');
+    let currentIndex = 0;
+
+    function updateSlider() {
+      const gap = parseFloat(getComputedStyle(track).gap) || 24;
+      const slideWidth = slides[0].getBoundingClientRect().width + gap;
+      track.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
+    }
+
+    // Advance forward and loop back to the first slide at the end
+    nextBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex + 1) % slides.length;
+      updateSlider();
+    });
+
+    // Move backward and wrap to the last slide from the start
+    prevBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+      updateSlider();
+    });
+
+    // Recalculate slide offset on window resize
+    window.addEventListener('resize', updateSlider);
+  });
+</script>
+
+</body>
+</html>
